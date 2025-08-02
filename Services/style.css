@@ -1,0 +1,481 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #eceffa;
+}
+
+.container {
+    /* height: 200vh; */
+    width: 97%;
+
+}
+.menu-toggle {
+  display: none;
+}
+
+nav {
+  height: 70px;
+  background-color: rgb(241, 237, 237);
+  position: relative;
+}
+
+h2 {
+  position: relative;
+  top: 18px;
+  left: 10px;
+}
+
+.menu-icon {
+    margin-top: 10px;
+  float: right;
+  padding-right: 10px;
+  cursor: pointer;
+  z-index: 2;
+  display: block; /* show hamburger by default */
+}
+
+.nav-list {
+  display: none;
+  list-style: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  /* height: 50vh; */
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+/* ✅ Show nav-list when checkbox is checked */
+.menu-toggle:checked + .menu-icon + .nav-list {
+  display: flex;
+}
+
+.nav-list li {
+  margin: 10px 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.nav-list a:hover{
+    color: orangered;
+}
+
+.nav-list button {
+  display: block;
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.services h2 {
+
+    position: relative;
+    top: 0;
+}
+ 
+.box {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+
+.b1 {
+    width: 80%;
+    height: 600px;
+    /* border: 1px solid; */
+    margin-bottom: 5%;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    width: 300px;
+    height: 60px;
+    margin: 20px 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.card i {
+    font-size: 22px;
+    margin-bottom: 15px;
+    width: 80px;
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #666;
+    font-size: 10px;
+}
+
+
+.services-section {
+    text-align: center;
+    padding: 40px 0px;
+
+}
+
+.subtitle {
+    color: green;
+    margin: 0px 0px 30px;
+    font-size: 13px;
+    text-align: center;
+
+}
+
+.title {
+    font-size: 28px;
+    margin: 10px 0 40px;
+    font-weight: 800;
+    color: #1c1c1c;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #005678, #00aaff);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.service-card h2 {
+    font-size: 16px;
+    margin: 0px 5px 30px 5px;
+    color: #111;
+}
+
+.service-card p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.service-card h3 {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.service-card button {
+    display: block;
+    width: 100px;
+    background: #e65c00;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+.service-card button:hover {
+    background: #cc4c00;
+}
+
+.services-section {
+    padding-top: 20px;
+    padding: 30px;
+}
+
+.services {
+    padding: 20px 0px;
+
+
+}
+
+.services h2 {
+    margin: 10px 0px 20px;
+    text-align: center;
+    margin-right: 20px;
+} 
+
+
+@media (min-width:768px) {
+     nav{
+    height: 70px;
+    background-color:  rgb(241, 237, 237);
+    display: flex;
+}
+ nav ul{
+    display: flex;
+    margin: 0;
+    margin-left: auto;
+    align-items: center;
+    list-style: none;
+}
+h2{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+li{
+    padding: 3px;
+    padding-right: 30px;
+}
+a:hover{
+    color: orangered;
+}
+
+ .nav-list button {
+    display: none;
+  }
+
+
+.menu-icon i{
+    color: #fff;
+    font-size: 30px;
+}
+.nav-list {
+    display: flex !important;
+    position: static;
+    height: auto;
+    width: auto;
+    background: none;
+    box-shadow: none;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 0;
+  }
+
+    .menu-icon {
+        display: none;
+    }
+
+
+    .box {
+        align-items: center;
+        height: 70vh;
+    }
+
+    .b1 {
+        width: 90%;
+        margin-bottom: 5%;
+    }
+
+    .service-card {
+        height: 250px;
+    }
+
+    .service-card h2 {
+        margin: 0px 5px 15px 5px;
+    }
+
+    .services-container-1 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .card {
+        background-color: #fff;
+        border-radius: 12px;
+        width: 300px;
+        height: 100px;
+        margin: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+        display: flex;
+        text-align: center;
+        display: flex;
+        align-items: center;
+    }
+
+    .card i {
+        font-size: 20px;
+        margin-bottom: 15px;
+        width: 100px;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+        color: #111;
+        margin-bottom: 10px;
+        padding: 10px 50px;
+    }
+
+    .card p {
+        color: #666;
+        font-size: 15px;
+    }
+
+    .subtitle {
+        margin-bottom: 30px;
+        padding: 0px 40px;
+        text-align: center;
+        font-size: 20px;
+
+    }
+
+    .services-section h1 {
+        margin-top: 20px 10px;
+    }
+
+    .service-card img {
+        margin-bottom: 15px;
+    }
+
+    .services-container {
+        justify-content: center;
+    }
+
+
+
+}
+
+
+
+
+@media (min-width:1024px){
+
+    .container{
+        width: 100%;
+    }
+    .box{
+        height: 100vh;
+    }
+    .nav-list{
+        gap: 20px;
+    }
+
+    .services-container-1{
+        width: 80%;
+    }
+
+    .services {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+ align-items: center;
+
+}
+
+    
+}
+
+@media (min-width:1280px) {
+
+    .services-container {
+        margin-top: 20px;
+        gap: 16px;
+    }
+
+
+    .box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+    }
+
+    .services-section h1 {
+        margin: 20px 0px
+    }
+
+    .services-section h3 {
+        text-align: center;
+        margin-bottom: 4%;
+    }
+
+    .services-section {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .services-container {
+        margin-top: 40px 0px;
+    }
+
+    .services-container-1 {
+        margin: 10px 0px;
+        height: 60vh;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+    }
+
+    .card {
+        margin: 20px 10px;
+        width: 500px;
+       
+    }
+
+    .service-card{
+        width: 20%;
+    }
+
+    .services-section {
+        padding-bottom: 5%;
+    }
+}

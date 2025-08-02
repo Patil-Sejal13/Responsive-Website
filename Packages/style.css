@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.container{
+    height: 200vh;
+    width: 100%;
+}
+.menu-toggle {
+  display: none;
+}
+
+nav {
+  height: 70px;
+  background-color: rgb(241, 237, 237);
+  position: relative;
+}
+
+h2 {
+  position: relative;
+  top: 18px;
+  left: 10px;
+}
+
+.menu-icon {
+    margin-top: 10px;
+  float: right;
+  padding-right: 10px;
+  cursor: pointer;
+  z-index: 2;
+  display: block; /* show hamburger by default */
+}
+
+.nav-list {
+  display: none;
+  list-style: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  /* height: 50vh; */
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+/* ✅ Show nav-list when checkbox is checked */
+.menu-toggle:checked + .menu-icon + .nav-list {
+  display: flex;
+}
+
+.nav-list li {
+  margin: 10px 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.nav-list a:hover{
+    color: orangered;
+}
+
+.nav-list button {
+  display: block;
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+h1{
+    margin-bottom: 15px;
+}
+h3{
+    margin-top: 10px;
+}
+
+.packages{
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.packages h2{
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.card{
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: calc(33.33% - 40px);
+    /* width: 400px; */
+    min-width: 280px;
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card .info{
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    color: orange;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.card h3{
+    padding: 0 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cd-contain{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cd{
+    background-color: white;
+    border-radius: 8px;
+    /* width: 350px; */
+    width: 300px;
+    height: 270px;
+    box-shadow: 0 2px 4px;
+    margin-bottom: 7%;
+}
+
+.cd img{
+    width: 100%;
+    height: 180px;
+}
+
+.cd-con{
+    padding:  15px;
+}
+
+.cd-con h3{
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.cd-con p{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+@media (min-width:768px) {
+   nav{
+    height: 70px;
+    background-color:  rgb(241, 237, 237);
+    display: flex;
+}
+ nav ul{
+    display: flex;
+    margin: 0;
+    margin-left: auto;
+    align-items: center;
+    list-style: none;
+}
+h2{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+li{
+    padding: 3px;
+    padding-right: 30px;
+}
+a:hover{
+    color: orangered;
+}
+
+ .nav-list button {
+    display: none;
+  }
+
+
+.menu-icon i{
+    color: #fff;
+    font-size: 30px;
+}
+.nav-list {
+    display: flex !important;
+    position: static;
+    height: auto;
+    width: auto;
+    background: none;
+    box-shadow: none;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding: 0;
+  }
+
+ .menu-icon {
+ display: none;
+ }
+
+.packages h2{
+    font-size: 2.1rem;
+}
+
+.cd{
+    width: 300px;
+    margin-right: 3%;
+}
+
+.cd-contain{
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+}
+
+@media (min-width:1024px) {
+ li{
+     padding: 13px;
+    padding-right: 30px;
+ }
+
+.cd-contain{
+ display: flex;
+ gap: 50px;
+ justify-content: center;
+flex-wrap: wrap;
+}
+.cd{
+    width: 350px;
+     margin-bottom: 0;
+     margin-right: 0;
+}
+.cd-contain{
+    flex-direction: row;
+}
+
+} 
